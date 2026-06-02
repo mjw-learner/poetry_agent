@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    container_name: mjwpoetry_web
+    restart: always
+    environment:
+      - DASHSCOPE_API_KEY=${DASHSCOPE_API_KEY}
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    networks:
+      - mjwnet
+
+networks:
+  mjwnet:
+    driver: bridge

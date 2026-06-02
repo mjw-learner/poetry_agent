@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古诗词解析与创作智能体 - 中华优秀传统文化传播助手</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📜 古诗词解析与创作Agent</h1>
+            <p>弘扬中华优秀传统文化 · 增强文化自信</p>
+            <div style="margin-top:8px;">
+                <label><input type="checkbox" id="sis-mode"> </label>
+            </div>
+        </header>
+
+        <!-- 功能切换栏 -->
+        <div class="tab-box">
+            <button class="tab active" onclick="switchTab('parse')">古诗解析</button>
+            <button class="tab" onclick="switchTab('create')">诗词创作</button>
+        </div>
+
+        <!-- 古诗解析模块 -->
+        <div id="parse" class="content active">
+            <textarea id="poetry-input" placeholder="请输入一首古诗（例如：床前明月光，疑是地上霜）"></textarea>
+            <div class="action"><button class="btn" onclick="doParse()">开始解析</button></div>
+            <div id="parse-result" class="result-box"></div>
+        </div>
+
+        <!-- 诗词创作模块（自定义关键词输入） -->
+        <div id="create" class="content">
+            <input type="text" id="topic-input" placeholder="输入主题/关键词，如：雨夜思乡、边塞豪情、春日闲游" class="input-text">
+            <select id="style-select">
+                <option value="五言">五言绝句</option>
+                <option value="七言">七言绝句</option>
+            </select>
+            <div class="action"><button class="btn" onclick="doCreate()">开始创作</button></div>
+            <div id="create-result" class="result-box"></div>
+            <div id="history-box" class="result-box" style="margin-top:12px;"></div>
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

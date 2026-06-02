@@ -1,0 +1,10 @@
+# 密钥环境文件（不上传！）
+.env
+# 虚拟环境目录
+.venv/
+# Python缓存文件夹
+__pycache__/
+*.pyc
+# 本地调试测试文件（可选，不需要上传）
+debug_dashscope.py
+test_*.py
